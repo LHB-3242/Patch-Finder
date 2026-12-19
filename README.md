@@ -1,37 +1,40 @@
-Patch Finder
+# Patch Finder
 
-Simple Windows tool to find, install, and roll back game translation patches. It automatically picks up games from Steam, Epic, and GOG.
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white)
+![Windows](https://img.shields.io/badge/OS-Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 
-Features
+A simple Windows tool to find, install, and roll back game translation patches. It automatically detects your games from **Steam**, **Epic Games**, and **GOG**.
 
-Searches GitHub and Bing (plus optional Serper/Google or Brave API keys for better results).
+### Features
+- Searches **GitHub** and **Bing** out of the box (optional **Serper / Google** or **Brave** API key in Settings for better results).
+- Supports **14 target languages**.
+- Full backup and rollback (restores replaced files and removes added ones).
+- Basic ZIP safety checks and local API key protection (**Windows DPAPI**).
+- 5 themes and 3 UI languages (**EN / ES / AR**).
 
-Supports 14 target languages.
-
-Full backup and rollback (restores replaced files and removes added ones).
-
-Basic ZIP safety checks and local key protection (Windows DPAPI).
-
-5 themes and 3 UI languages (EN, ES, AR).
-
-How to run
-
+### How to run
+```bash
 pip install pywebview requests
-python patch_manager.py
+python Patch-Finder.py
+```
 
+> **Note:** If you add an API key in Settings, it's saved locally in `config.json`. Don't share or commit that file.
 
-Note: If you add an API key in Settings, it saves locally in config.json. Don't share or commit that file.
+---
 
-بالعربي
+<div dir="rtl">
 
-أداة ويندوز بسيطة للبحث عن تعريبات وترجمات الألعاب، وتركيبها، واستعادة الملفات الأصلية إذا ما ضبطت. تقرأ ألعابك تلقائياً من Steam وEpic وGOG.
+### بالعربي
 
-تبحث في GitHub وBing (وتقدر تحط مفتاح Serper أو Brave في الإعدادات لنتائج أدق).
+أداة ويندوز بسيطة للبحث عن تعريبات وترجمات الألعاب، وتركيبها، واستعادة الملفات الأصلية إذا ما ضبطت. تقرأ ألعابك تلقائياً من **Steam** و**Epic** و**GOG**.
 
-تدعم 14 لغة بحث، و3 لغات للواجهة، و5 ثيمات.
+- تبحث في **GitHub** و**Bing** (وتقدر تحط مفتاح **Serper** أو **Brave** في الإعدادات لنتائج أدق).
+- تدعم **14 لغة** للبحث، و**3 لغات** للواجهة، و**5 ثيمات**.
+- تحفظ نسخة احتياطية كاملة (ترجع الملفات القديمة وتحذف الجديدة).
 
-تحفظ نسخة احتياطية كاملة (ترجع الملفات القديمة وتحذف الجديدة).
+**التشغيل:**
+</div>
 
-التشغيل:
-
-pip install pywebview requests && python patch_manager.py
+```bash
+pip install pywebview requests && python Patch-Finder.py
+```
