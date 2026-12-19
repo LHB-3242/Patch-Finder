@@ -38,3 +38,5 @@ python Patch-Finder.py
 ```bash
 pip install pywebview requests && python Patch-Finder.py
 ```
+
+<img width="1138" height="694" alt="image" src="https://github.com/user-attachments/assets/bbeac172-d1c2-4701-b6f1-350aab0171fa" />
